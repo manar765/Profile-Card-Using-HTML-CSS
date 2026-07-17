@@ -1,0 +1,104 @@
+body{
+  height: 100vh;
+  background-image: url("image.img/OIP.jpg");
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+h2{
+  color: white;
+  font-weight: bold;
+}
+.total{
+  
+ display: flex;
+  align-items: center;
+   justify-content: center;
+   min-height: 100vh;
+   width: 100%;
+   position: relative;
+  animation: moveUpDown 2s infinite alternate;
+   
+}
+@keyframes moveUpDown {
+  from {
+    top: 0;
+  }
+  to {
+    top: 50px;
+  }
+}
+*{
+  box-sizing: border-box;
+}
+.card{
+    width: 350px;
+    height: 450px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    background-color: rgba(100, 92, 95, 0.6); 
+     
+}
+
+.banner{
+  width: 350px;  
+  height: 80px;  
+  background-color: rgba(245, 183, 187, 0.2);         
+  /* background: #4a90e2;              */
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+p{
+  margin-top: -10px;
+}
+img{
+  box-shadow: 0 4px 10px rgba(234, 205, 205, 0.6);
+  border-radius: 50%;
+  border: 3px solid rgb(236, 218, 218);
+  width: 100px;
+  z-index: .8;
+}
+.img{
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+   margin-top: -20px;
+}
+.status{
+  display: flex;
+  flex-direction: row;
+  margin: 20px;
+  margin-left: 70px;
+  gap: 40px;
+}
+.ostatus {
+  color:white;
+  margin-left: 13px;
+}
+span {
+  font-weight: 300px;
+  color: rgb(163, 119, 119);
+  font-weight: bold;
+  
+}
+button{
+  border: 1px solid rgb(104, 95, 95);;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  width: 150px;
+  height: 60px;
+  border-radius: 50px;
+ color:white;
+ background-color:rgb(132, 120, 120);
+}
+button:hover{
+  background-color: rgb(126, 104, 104);
+  color: black;
+  font-weight: bold;
+}
+
+
+.posActive{
+  display: flex;
+}
